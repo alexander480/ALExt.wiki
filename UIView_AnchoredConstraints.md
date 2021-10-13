@@ -13,7 +13,7 @@ struct AnchoredConstraints
 
 ## Properties
 
-### `leading`
+### `bottom`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -39,33 +39,7 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
-### `trailing`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
 ### `centerY`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
-### `width`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -91,7 +65,20 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
-### `bottom`
+### `trailing`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
+### `leading`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -105,6 +92,19 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dl>
 
 ### `centerX`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
+### `width`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
