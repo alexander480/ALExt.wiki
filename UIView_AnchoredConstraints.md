@@ -13,59 +13,7 @@ struct AnchoredConstraints
 
 ## Properties
 
-### `centerX`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
 ### `trailing`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
-### `centerY`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
-### `width`
-
-<dl>
-<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
-<dd>
-
-``` swift
-var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
-```
-
-</dd>
-</dl>
-
-### `height`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -91,6 +39,19 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
+### `width`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
 ### `leading`
 
 <dl>
@@ -104,7 +65,46 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
+### `centerX`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
 ### `bottom`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
+### `height`
+
+<dl>
+<dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
+<dd>
+
+``` swift
+var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutConstraint?
+```
+
+</dd>
+</dl>
+
+### `centerY`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
