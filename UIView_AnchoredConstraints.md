@@ -13,7 +13,7 @@ struct AnchoredConstraints
 
 ## Properties
 
-### `bottom`
+### `height`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -52,7 +52,7 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
-### `height`
+### `centerX`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
@@ -91,7 +91,7 @@ var top, leading, bottom, trailing, width, height, centerX, centerY: NSLayoutCon
 </dd>
 </dl>
 
-### `centerX`
+### `bottom`
 
 <dl>
 <dt><code>canImport(UIKit) && !os(watchOS)</code></dt>
